@@ -2,7 +2,7 @@ Welcome to the backend-hokim wiki!
 
 # 참고자료
 
-## github Action
+## github Action(CI/CD)
 - [깃허브 액션 문법](https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions)
 - [nodejs 빌드/테스트](https://docs.github.com/en/actions/guides/building-and-testing-nodejs)
 - [깃허브 액션으로 ssh 접속하기](https://github.com/appleboy/ssh-action)
