@@ -10,7 +10,7 @@ Welcome to the backend-hokim wiki!
 ## Access/Refresh Token
 - [[Node.js] JWT: Access Token & Refresh Token 인증 구현](https://cotak.tistory.com/102)
 
-##세션
+## 세션
 - [세션 저장소로 db를 사용하는 이유](https://devhaks.github.io/2019/04/20/session-strategy/)
 
 
