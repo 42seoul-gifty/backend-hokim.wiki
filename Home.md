@@ -13,6 +13,10 @@ Welcome to the backend-hokim wiki!
 ## 세션
 - [세션 저장소로 db를 사용하는 이유](https://devhaks.github.io/2019/04/20/session-strategy/)
 
+## mysql
+- [Disable ONLY_FULL_GROUP_BY](https://stackoverflow.com/questions/23921117/disable-only-full-group-by)
+- [쉘스크립트 작성 시 비밀번호 경고 처리하기](https://abruption.github.io/posts/MySQL-password-insecure/)
+
 
 
 
